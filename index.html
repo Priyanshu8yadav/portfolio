@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priyanshu Yadav | System</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=IBM+Plex+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+  <!-- Fake Boot Loader -->
+  <div id="bootloader">
+    <div class="matrix-rain" id="matrix-rain"></div>
+    <div class="boot-content">
+      <div id="boot-text"></div>
+      <div class="progress-bar-container"><div id="progress-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- Custom Brutalist Crosshair Cursor -->
+  <div class="cursor-x" id="cursor-x"></div>
+  <div class="cursor-y" id="cursor-y"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- CRT overlay & noise -->
+  <div class="crt-overlay"></div>
+  <div class="noise-bg"></div>
+
+  <!-- Background Interactive Grid -->
+  <canvas id="bg-canvas"></canvas>
+
+  <main id="main-content">
+    
+    <!-- Top System Bar -->
+    <header class="sys-bar">
+      <div class="coord" id="mouse-coord">X:0000 Y:0000</div>
+      <div class="sys-status"><span class="blink"></span> SYS.ONLINE // RIYANSH</div>
+    </header>
+
+    <!-- 1. The Hero/Hook Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content">
+        <h1 class="hero-title hero-glitch" data-text="PRIYANSHU YADAV">PRIYANSHU YADAV</h1>
+        <h2 class="hero-subtitle decipher-text" data-target="I BUILD THINGS THAT THINK.">I BUILD THINGS THAT THINK.</h2>
+        
+        <p class="hero-intro highlight-text">
+          I manipulate bits and bytes in C++ and Java for speed, train massive neural networks in Python for intelligence, and build full-stack web architectures to make sure humans can actually use the result. I am also an independent researcher pushing boundaries in ML. I essentially play God with software. What's your superpower?
+        </p>
+        
+        <nav class="hero-links">
+          <a href="https://github.com/Priyanshu8yadav" target="_blank" class="btn-brutal" data-text="[GITHUB]">[GITHUB]</a>
+          <a href="https://www.linkedin.com/in/priyanshu8yadav" target="_blank" class="btn-brutal" data-text="[LINKEDIN]">[LINKEDIN]</a>
+          <a href="mailto:priyanshu322006@gmail.com" class="btn-brutal" data-text="[EMAIL]">[EMAIL]</a>
+          <a href="#" class="btn-brutal" data-text="[CV_DUMP]">[CV_DUMP]</a>
+        </nav>
+      </div>
+
+      <!-- Hero Graphic: Stylized Profile Picture -->
+      <div class="hero-profile">
+        <div class="profile-container brutal-box interactive">
+          <img src="profile.jpg" alt="Priyanshu Yadav" class="profile-img">
+          <div class="profile-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Marquee separator -->
+    <div class="marquee-container">
+      <div class="marquee">
+        <span>SOFTWARE ENGINEER</span><span>///</span><span>RESEARCHER</span><span>///</span><span>FULL-STACK</span><span>///</span><span>AI & ML</span><span>///</span><span>SYSTEMS</span><span>///</span>
+        <span>SOFTWARE ENGINEER</span><span>///</span><span>RESEARCHER</span><span>///</span><span>FULL-STACK</span><span>///</span><span>AI & ML</span><span>///</span><span>SYSTEMS</span><span>///</span>
+      </div>
+    </div>
+
+    <!-- 2. RESEARCH ARCHIVE -->
+    <section class="work-section clip-reveal" id="research">
+      <h2 class="section-title decipher-text" data-target="RESEARCH ARCHIVE.">RESEARCH ARCHIVE.</h2>
+      
+      <div class="project-list">
+        <article class="project-card brutal-box interactive">
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="status blink-fast">[IEEE CONFERENCE / UNDER PEER REVIEW]</span>
+              <span class="year">2026</span>
+            </div>
+            <h3 class="project-title">CA CRS CROWD SAFETY SYSTEM (PAPER)</h3>
+            <p class="project-desc">
+              Independent research focusing on theoretical frameworks and novel algorithms for crowd safety. Developed advanced models for real-time crowd density estimation using thermal imaging, YOLOv8, and optical flow to prevent stampedes. Currently under peer review at a major IEEE Conference.
+            </p>
+            <div class="project-tech">
+              <span>RESEARCH</span><span>YOLOv8</span><span>OPTICAL FLOW</span><span>PYTHON</span><span>IEEE</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. HACKATHON DEPLOYMENTS -->
+    <section class="work-section clip-reveal" id="hackathons">
+      <h2 class="section-title decipher-text" data-target="HACKATHON DEPLOYMENTS.">HACKATHON DEPLOYMENTS.</h2>
+      
+      <div class="project-list">
+        
+        <article class="project-card brutal-box interactive">
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="status">[DEPLOYED PROTOTYPE]</span>
+              <span class="year">2026</span>
+            </div>
+            <h3 class="project-title">CROWD SAFETY SYSTEM (HACKATHON BUILD)</h3>
+            <p class="project-desc">
+              The practical, rapid-prototype implementation of my crowd safety research. Built under intense time constraints during a major hackathon, proving that the theoretical ML models can be deployed in a live, real-world edge environment.
+            </p>
+            <div class="project-tech">
+              <span>RAPID PROTOTYPING</span><span>COMPUTER VISION</span><span>EDGE DEPLOYMENT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card brutal-box interactive">
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="status blink-fast">[ACTIVE MISSION]</span>
+              <span class="year">2026</span>
+            </div>
+            <h3 class="project-title">ISRO BHARATIYA ANTARIKSH HACKATHON</h3>
+            <p class="project-desc">
+              Team registered and actively building. We intentionally picked the "Advance Toughness Level" problem because simple things are boring. Architecting massive data pipelines and AI optimizations.
+            </p>
+            <div class="project-tech">
+              <span>DATA PIPELINE</span><span>OPTIMIZATION</span><span>AI</span>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+    </section>
+
+    <!-- 4. The Arsenal -->
+    <section class="arsenal-section clip-reveal" id="arsenal">
+      <h2 class="section-title decipher-text" data-target="THE ARSENAL.">THE ARSENAL.</h2>
+      
+      <div class="arsenal-grid">
+        
+        <div class="arsenal-category brutal-box">
+          <h3 class="category-title">01. CORE ENGINE</h3>
+          <span class="category-subtitle">LOW-LEVEL & DSA</span>
+          <ul class="skill-list">
+            <li>C++</li>
+            <li>C</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li class="skill-detail">> Algorithms & Data Structures optimization</li>
+          </ul>
+        </div>
+        
+        <div class="arsenal-category brutal-box">
+          <h3 class="category-title">02. INTELLIGENCE</h3>
+          <span class="category-subtitle">AI / ML / CV</span>
+          <ul class="skill-list">
+            <li>YOLOv8</li>
+            <li>Optical Flow</li>
+            <li>Computer Vision</li>
+            <li>Data Training Pipelines</li>
+            <li>ML Model Optimization</li>
+          </ul>
+        </div>
+        
+        <div class="arsenal-category brutal-box">
+          <h3 class="category-title">03. INTERFACE</h3>
+          <span class="category-subtitle">FULL-STACK WEB</span>
+          <ul class="skill-list">
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Modern Frameworks</li>
+            <li>Node.js</li>
+            <li>API Deployment</li>
+          </ul>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section class="contact-section clip-reveal" id="contact">
+      <h2 class="section-title decipher-text" data-target="INITIATE SEQUENCE.">INITIATE SEQUENCE.</h2>
+      <div class="contact-box brutal-box">
+        <p class="contact-text">
+          READY TO BUILD SOMETHING RIDICULOUS?
+        </p>
+        <a href="mailto:priyanshu322006@gmail.com" class="btn-brutal massive-btn" data-text="HIT ME UP.">HIT ME UP.</a>
+      </div>
+    </section>
+
+  </main>
+  
+  <footer class="sys-footer">
+    <p>SYSTEM.HALTED_EOF. // PRIYANSHU YADAV // 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
